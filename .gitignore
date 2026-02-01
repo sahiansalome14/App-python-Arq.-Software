@@ -1,0 +1,16 @@
+# Entornos
+.env
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Django
+*.log
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
+
+# Anaconda
+.env/
